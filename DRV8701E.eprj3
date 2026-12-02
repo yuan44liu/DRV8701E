@@ -1,10 +1,10 @@
 {
   "name": "DRV8701E",
-  "owner_uuid": "8ca5a80b8df56171ff3fa269ec4a6891",
-  "creator_uuid": "8ca5a80b8df56171ff3fa269ec4a6891",
-  "created_at": "2026-12-02 08:49:38",
-  "updated_at": "2026-12-02 08:49:39",
-  "modifier_uuid": "8ca5a80b8df56171ff3fa269ec4a6891",
+  "owner_uuid": "a5cef5ef7eaa017d5a11e25f3df29ef8",
+  "creator_uuid": "a5cef5ef7eaa017d5a11e25f3df29ef8",
+  "created_at": "2026-12-02 09:29:37",
+  "updated_at": "2026-12-02 09:29:37",
+  "modifier_uuid": "a5cef5ef7eaa017d5a11e25f3df29ef8",
   "content": "",
   "archive": false,
   "cbb_project": 0,
@@ -19,66 +19,66 @@
   "format": "folder",
   "profile": {
     "boards": {
-      "77c5260e9845763b": {
-        "uuid": "77c5260e9845763b",
+      "2c6aabd7d0d3e5f2": {
+        "uuid": "2c6aabd7d0d3e5f2",
         "title": "Board1",
         "zIndex": 1
       }
     },
     "schematics": {
-      "64829c9b3e6e1718": {
-        "uuid": "64829c9b3e6e1718",
+      "6e4db87373329fd7": {
+        "uuid": "6e4db87373329fd7",
         "name": "Schematic1",
-        "board": "77c5260e9845763b",
+        "board": "2c6aabd7d0d3e5f2",
         "source": "",
-        "version": "1796201378999",
-        "updateTime": 1796201378999
+        "version": "1796203777355",
+        "updateTime": 1796203777355
       }
     },
     "sheets": {
-      "f09727515afc28c1": {
-        "uuid": "f09727515afc28c1",
+      "7a90f2980a9fbcf4": {
+        "uuid": "7a90f2980a9fbcf4",
         "title": "Power_Control",
-        "schematic_uuid": "64829c9b3e6e1718",
+        "schematic_uuid": "6e4db87373329fd7",
         "zIndex": 1,
         "source": "",
-        "version": "1796201379000",
-        "updateTime": 1796201379000
+        "version": "1796203777356",
+        "updateTime": 1796203777356
       },
-      "ce215b70cd48bfc6": {
-        "uuid": "ce215b70cd48bfc6",
+      "c778624037417f13": {
+        "uuid": "c778624037417f13",
         "title": "Motor_A_Driver",
-        "schematic_uuid": "64829c9b3e6e1718",
+        "schematic_uuid": "6e4db87373329fd7",
         "zIndex": 2,
         "source": "",
-        "version": "1796201379003",
-        "updateTime": 1796201379003
+        "version": "1796203777359",
+        "updateTime": 1796203777359
       },
-      "3d831df4e7ee4a96": {
-        "uuid": "3d831df4e7ee4a96",
+      "c29facd03adc21b1": {
+        "uuid": "c29facd03adc21b1",
         "title": "Motor_B_Driver",
-        "schematic_uuid": "64829c9b3e6e1718",
+        "schematic_uuid": "6e4db87373329fd7",
         "zIndex": 3,
         "source": "",
-        "version": "1796201379005",
-        "updateTime": 1796201379005
+        "version": "1796203777361",
+        "updateTime": 1796203777361
       }
     },
     "pcbs": {
-      "54ea524b88475b0f": {
-        "uuid": "54ea524b88475b0f",
+      "ec64f6ec0813edfd": {
+        "uuid": "ec64f6ec0813edfd",
         "title": "PCB1",
-        "board": "77c5260e9845763b",
+        "board": "2c6aabd7d0d3e5f2",
         "parent_uuid": "",
         "source": "",
-        "version": "1796201378992",
-        "updateTime": 1796201378992
+        "version": "1796203777346",
+        "updateTime": 1796203777346
       }
     },
     "panels": {},
     "blockSymbols": {},
     "owner": {
-      "uuid": "8ca5a80b8df56171ff3fa269ec4a6891"
+      "uuid": "a5cef5ef7eaa017d5a11e25f3df29ef8"
     },
     "simSchematics": {},
     "simulations": {}
