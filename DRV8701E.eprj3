@@ -1,0 +1,90 @@
+{
+  "name": "DRV8701E",
+  "owner_uuid": "8ca5a80b8df56171ff3fa269ec4a6891",
+  "creator_uuid": "8ca5a80b8df56171ff3fa269ec4a6891",
+  "created_at": "2026-12-02 08:49:38",
+  "updated_at": "2026-12-02 08:49:39",
+  "modifier_uuid": "8ca5a80b8df56171ff3fa269ec4a6891",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 1,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "77c5260e9845763b": {
+        "uuid": "77c5260e9845763b",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "64829c9b3e6e1718": {
+        "uuid": "64829c9b3e6e1718",
+        "name": "Schematic1",
+        "board": "77c5260e9845763b",
+        "source": "",
+        "version": "1796201378999",
+        "updateTime": 1796201378999
+      }
+    },
+    "sheets": {
+      "f09727515afc28c1": {
+        "uuid": "f09727515afc28c1",
+        "title": "Power_Control",
+        "schematic_uuid": "64829c9b3e6e1718",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796201379000",
+        "updateTime": 1796201379000
+      },
+      "ce215b70cd48bfc6": {
+        "uuid": "ce215b70cd48bfc6",
+        "title": "Motor_A_Driver",
+        "schematic_uuid": "64829c9b3e6e1718",
+        "zIndex": 2,
+        "source": "",
+        "version": "1796201379003",
+        "updateTime": 1796201379003
+      },
+      "3d831df4e7ee4a96": {
+        "uuid": "3d831df4e7ee4a96",
+        "title": "Motor_B_Driver",
+        "schematic_uuid": "64829c9b3e6e1718",
+        "zIndex": 3,
+        "source": "",
+        "version": "1796201379005",
+        "updateTime": 1796201379005
+      }
+    },
+    "pcbs": {
+      "54ea524b88475b0f": {
+        "uuid": "54ea524b88475b0f",
+        "title": "PCB1",
+        "board": "77c5260e9845763b",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796201378992",
+        "updateTime": 1796201378992
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "8ca5a80b8df56171ff3fa269ec4a6891"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "",
+    "settings": {}
+  }
+}
